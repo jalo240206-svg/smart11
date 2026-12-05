@@ -1,0 +1,23 @@
+SMART11 — sitio web frontend
+================================
+
+Contenido:
+- index.html: página principal.
+- styles.css: estilos responsive.
+- app.js: interacciones de navegación, preguntas frecuentes, modales, formulario y selección de cursos.
+
+Cómo abrir:
+1. Descomprime SMART11_PRO.zip.
+2. Abre la carpeta SMART11_PRO.
+3. Haz doble clic en index.html o usa Visual Studio Code + Live Server.
+
+IMPORTANTE — antes de vender cursos:
+Esta entrega es un frontend profesional y navegable. No incluye un backend ni servicios reales de autenticación, almacenamiento de usuarios, correo o cobros.
+- Inicio de sesión/registro: integra Firebase Authentication o Supabase Auth con Google OAuth y correo/contraseña. No guardes contraseñas directamente en JavaScript ni en localStorage.
+- Pagos: integra Wompi o Mercado Pago desde un backend. La confirmación debe validarse mediante webhook/servidor antes de habilitar el curso.
+- Contacto: conecta el formulario con un backend o proveedor de formularios/correo.
+- Sustituye testimonios ilustrativos, correo y precios de ejemplo por información real.
+- Las fotografías son imágenes remotas de Unsplash y requieren conexión a internet. Puedes reemplazar sus URL por tus propias imágenes.
+- Añade páginas legales, política de tratamiento de datos y términos de servicio antes de publicar.
+
+La selección de curso y la ventana de pago son demostrativas: no se realiza ningún cobro.
